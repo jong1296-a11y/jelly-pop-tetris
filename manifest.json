@@ -1,0 +1,26 @@
+{
+  "name": "젤리팝 디저트 테트리스",
+  "short_name": "젤리팝 테트리스",
+  "description": "달콤한 디저트 젤리 블록을 쌓는 젤리팝 디저트 테트리스",
+  "lang": "ko",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#8fdcce",
+  "theme_color": "#7fe0cf",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
